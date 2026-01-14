@@ -1,0 +1,8 @@
+/vendor/
+/node_modules/
+.env
+*.log
+
+# XAMPP / local
+/.vscode/
+/.idea/
